@@ -1,8 +1,10 @@
-Here’s your README for the new file:
 
 NumPy and Pandas Practice 📊
+
 A practice script covering the fundamentals of NumPy and Pandas — the two core libraries used in every Machine Learning and Data Science project.
+
 What This Covers
+
 NumPy
 
 	∙	Creating and manipulating arrays
